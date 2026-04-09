@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4C5338-2F60-474D-86B3-BE9EDFE497B8}|LABSEM3\\LABSEM3.csproj|c:\\users\\docente\\downloads\\labsem3\\labsem3\\labsem3\\views\\home\\historia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE4C5338-2F60-474D-86B3-BE9EDFE497B8}|LABSEM3\\LABSEM3.csproj|solutionrelative:labsem3\\views\\home\\historia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4C5338-2F60-474D-86B3-BE9EDFE497B8}|LABSEM3\\LABSEM3.csproj|c:\\users\\docente\\downloads\\labsem3\\labsem3\\labsem3\\views\\home\\categoria.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE4C5338-2F60-474D-86B3-BE9EDFE497B8}|LABSEM3\\LABSEM3.csproj|solutionrelative:labsem3\\views\\home\\categoria.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4C5338-2F60-474D-86B3-BE9EDFE497B8}|LABSEM3\\LABSEM3.csproj|c:\\users\\docente\\downloads\\labsem3\\labsem3\\labsem3\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE4C5338-2F60-474D-86B3-BE9EDFE497B8}|LABSEM3\\LABSEM3.csproj|solutionrelative:labsem3\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4C5338-2F60-474D-86B3-BE9EDFE497B8}|LABSEM3\\LABSEM3.csproj|c:\\users\\docente\\downloads\\labsem3\\labsem3\\labsem3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE4C5338-2F60-474D-86B3-BE9EDFE497B8}|LABSEM3\\LABSEM3.csproj|solutionrelative:labsem3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4C5338-2F60-474D-86B3-BE9EDFE497B8}|LABSEM3\\LABSEM3.csproj|c:\\users\\docente\\downloads\\labsem3\\labsem3\\labsem3\\views\\home\\rese\u00F1as.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE4C5338-2F60-474D-86B3-BE9EDFE497B8}|LABSEM3\\LABSEM3.csproj|solutionrelative:labsem3\\views\\home\\rese\u00F1as.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4C5338-2F60-474D-86B3-BE9EDFE497B8}|LABSEM3\\LABSEM3.csproj|c:\\users\\docente\\downloads\\labsem3\\labsem3\\labsem3\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE4C5338-2F60-474D-86B3-BE9EDFE497B8}|LABSEM3\\LABSEM3.csproj|solutionrelative:labsem3\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4C5338-2F60-474D-86B3-BE9EDFE497B8}|LABSEM3\\LABSEM3.csproj|c:\\users\\docente\\downloads\\labsem3\\labsem3\\labsem3\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE4C5338-2F60-474D-86B3-BE9EDFE497B8}|LABSEM3\\LABSEM3.csproj|solutionrelative:labsem3\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4C5338-2F60-474D-86B3-BE9EDFE497B8}|LABSEM3\\LABSEM3.csproj|c:\\users\\docente\\downloads\\labsem3\\labsem3\\labsem3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE4C5338-2F60-474D-86B3-BE9EDFE497B8}|LABSEM3\\LABSEM3.csproj|solutionrelative:labsem3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4C5338-2F60-474D-86B3-BE9EDFE497B8}|LABSEM3\\LABSEM3.csproj|c:\\users\\docente\\downloads\\labsem3\\labsem3\\labsem3\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE4C5338-2F60-474D-86B3-BE9EDFE497B8}|LABSEM3\\LABSEM3.csproj|solutionrelative:labsem3\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\LABSEM3\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "LABSEM3\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\LABSEM3\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "LABSEM3\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T02:10:34.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Rese\u00F1as.cshtml",
+              "DocumentMoniker": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\LABSEM3\\Views\\Home\\Rese\u00F1as.cshtml",
+              "RelativeDocumentMoniker": "LABSEM3\\Views\\Home\\Rese\u00F1as.cshtml",
+              "ToolTip": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\LABSEM3\\Views\\Home\\Rese\u00F1as.cshtml",
+              "RelativeToolTip": "LABSEM3\\Views\\Home\\Rese\u00F1as.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T01:50:30.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Historia.cshtml",
+              "DocumentMoniker": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\LABSEM3\\Views\\Home\\Historia.cshtml",
+              "RelativeDocumentMoniker": "LABSEM3\\Views\\Home\\Historia.cshtml",
+              "ToolTip": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\LABSEM3\\Views\\Home\\Historia.cshtml",
+              "RelativeToolTip": "LABSEM3\\Views\\Home\\Historia.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T01:50:18.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\LABSEM3\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LABSEM3\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\LABSEM3\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LABSEM3\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T01:37:20.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\LABSEM3\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "LABSEM3\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\LABSEM3\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "LABSEM3\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T01:32:55.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Categoria.cshtml",
+              "DocumentMoniker": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\LABSEM3\\Views\\Home\\Categoria.cshtml",
+              "RelativeDocumentMoniker": "LABSEM3\\Views\\Home\\Categoria.cshtml",
+              "ToolTip": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\LABSEM3\\Views\\Home\\Categoria.cshtml",
+              "RelativeToolTip": "LABSEM3\\Views\\Home\\Categoria.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAqwD8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T01:30:36.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\LABSEM3\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "LABSEM3\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\LABSEM3\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "LABSEM3\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T01:28:38.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\LABSEM3\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "LABSEM3\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\LABSEM3\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "LABSEM3\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T01:17:03.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\LABSEM3\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "LABSEM3\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\DOCENTE\\Downloads\\LABSEM3\\LABSEM3\\LABSEM3\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "LABSEM3\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T01:17:02.413Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

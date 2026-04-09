@@ -1,0 +1,83 @@
+﻿@{
+    ViewData["Title"] = "Categoria";
+}
+<h1>@ViewData["Title"]</h1>
+
+<div class="text-center">
+    <h1 class="display-4">Pagina de Categoria</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+
+    <p>Diseño y arquitectura del software</p>
+    <p>Gianino Naranjo</p>
+</div>
+
+<hr />
+
+<style>
+    .categoria {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        font-family: Arial, sans-serif;
+    }
+
+    .categoria-card {
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        padding: 15px;
+        width: 250px;
+        background-color: #f9f9f9;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+        .categoria-card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .categoria-card h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .categoria-card p {
+            color: #555;
+            font-size: 14px;
+        }
+</style>
+
+<div class="categoria">
+    <div class="categoria-card">
+        <img src="~/images/comida marina.png" alt="Comida Marina">
+        <h3>Comida Marina</h3>
+        <p>Deliciosos platos con pescados, mariscos frescos y recetas típicas de la costa.</p>
+    </div>
+
+    <div class="categoria-card">
+        <img src="~/images/comida andina.jpg" alt="Comida Andina">
+        <h3>Comida Andina</h3>
+        <p>Platos tradicionales de la región andina, con ingredientes autóctonos como quinoa, papa y maíz.</p>
+    </div>
+
+    <div class="categoria-card">
+        <img src="~/images/comida criolla.jpg" alt="Comida Criolla">
+        <h3>Comida Criolla</h3>
+        <p>Recetas tradicionales mezclando sabores locales con influencias históricas y culturales.</p>
+    </div>
+
+    <div class="categoria-card">
+        <img src="~/images/comida internacional.jpg" alt="Comida Internacional">
+        <h3>Comida Internacional</h3>
+        <p>Platos populares de otras partes del mundo, preparados con ingredientes frescos y auténticos.</p>
+    </div>
+
+    <div class="categoria-card">
+        <img src="~/images/postres.jpg" alt="Postres">
+        <h3>Postres</h3>
+        <p>Dulces y postres típicos para finalizar tu comida con un toque delicioso.</p>
+    </div>
+</div>
